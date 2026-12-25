@@ -79,12 +79,10 @@ function Portrait() {
           <div aria-hidden="true" className="absolute inset-0 translate-x-3 translate-y-3 rounded-t-[999px] rounded-b-[2rem] border border-lilac/40 transition-transform duration-500 group-hover:translate-x-5 group-hover:translate-y-5 sm:translate-x-4 sm:translate-y-4" />
           <div className="relative h-full w-full overflow-hidden rounded-t-[999px] rounded-b-[2rem] bg-ink-2 ring-1 ring-fg/15">
             <img
-              src="/images/doha-sm.webp"
-              srcSet="/images/doha-sm.webp 543w, /images/doha.webp 1086w"
-              sizes="(min-width:1024px) 460px, (min-width:640px) 340px, 300px"
+              src="/images/profile-art.svg"
               width="1086"
               height="1448"
-              alt="Portrait of Doha Emad"
+              alt="Animated illustration of a developer wearing a hijab"
               fetchPriority="high"
               decoding="async"
               className="h-full w-full object-cover object-top transition-transform duration-[900ms] ease-out group-hover:scale-[1.04]"
